@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores principales -->
+    <color name="colorPrimary">#a01f2a</color>
+    <color name="colorPrimaryDark">#000000</color>
+    <color name="colorAccent">#05460a</color>        <!-- Verde menta -->
+
+    <!-- Colores de fondo y texto -->
+    <color name="background">#F8FAFD</color>         <!-- Gris muy claro -->
+    <color name="surface">#FFFFFF</color>            <!-- Fondo tarjetas -->
+    <color name="textPrimary">#212121</color>        <!-- Texto principal -->
+    <color name="textSecondary">#555555</color>      <!-- Texto secundario mejorado -->
+
+    <!-- Errores y advertencias -->
+    <color name="error">#D32F2F</color>
+
+    <!-- Colores base -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

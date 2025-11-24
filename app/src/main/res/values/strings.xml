@@ -1,0 +1,20 @@
+<resources>
+    <!--  CREDENCIALES APLICATIVOS -->
+
+    <string name="app_name">App Orquideas</string>
+    <string name="control_por_voz">Control por voz</string>
+    <string name="control_manual">Control Manual</string>
+    <string name="encender">Encender</string>
+    <string name="apagar">Apagar</string>
+
+
+    <!-- LOGIN -->
+    <string name="titulo_login">Ingrese Sesion</string>
+    <string name="lbl_usuario">Usuario</string>
+    <string name="txt_usuario">correo@correo.com</string>
+    <string name="lbl_password">Password</string>
+    <string name="txt_password">Ingrese Contraseña</string>
+    <string name="btn_ingresar">Ingresar</string>
+    <string name="lbl_crear_cuenta">No tiene cuenta?, Registrate</string>
+
+</resources>
